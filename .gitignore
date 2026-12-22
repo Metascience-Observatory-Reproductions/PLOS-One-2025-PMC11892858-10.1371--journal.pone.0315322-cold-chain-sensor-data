@@ -1,0 +1,9 @@
+# third-party documents kept for local reference only, not for redistribution
+sources/
+# the paper's supplementary files, downloaded by fetch_data.py
+data/
+# run records and logs: kept locally, not published
+*run_meta*.json
+*.log
+*_log.txt
+log.txt
